@@ -1,140 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sales Registration Form</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Sales Regitration</title>
-    <link rel="stylesheet" href="styles[1].css">
-
-</head>
-<style>
-    body {
-        margin: 0;
-        padding: 0;
-
-    }
-
-    .container {
-        width: 100%;
-        height: 100vh;
-        display: flex;
-        flex-direction: row;
-        column-gap: 10px;
-    }
-
-    .sidebar {
-        flex: 1;
-        border-right-width: 1px;
-        border-right-color: black;
-        border-right-style: solid;
-
-        border-right: 1px solid black;
-
-    }
-
-    .content {
-        flex: 3;
-
-    }
-
-    .input-container {
-        display: flex;
-        column-gap: 10px;
-
-    }
-
-    .input-section {
-        display: flex;
-        flex-direction: column;
-        flex: 1;
-    }
-    
-    .item-grid{
-        display: flex;
-        gap: 15px;
-        align-items: flex-end;
-    }
-    .item-grid> div{
-        flex: 1;s
-    }
-</style>
-
-
-<body>
+  <body>
     <div class="container">
-        <div class="sidebar">
-            <div>
-                <h3>Your name</h3>
-                <a href="dashboard.html">Dashboard</a>
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div><a href="#">Dashboard</a></div>
+        <div><a href="#">Supplier Management</a></div>
+        <div><a href="#">Sales Management</a></div>
+      </div>
 
+      <!-- Content -->
+      <div class="content">
+        <form action="" method="get">
+          <!-- SECTION 1 -->
+          <section>
+            <h1>Sales Registration</h1>
+
+            <div class="input-container">
+              <div class="input-section">
+                <label for="salesDate">Sales Date</label>
+                <input type="date" id="salesDate" required />
+              </div>
+
+              <div class="input-section">
+                <label for="salesPerson">Sales Person</label>
+                <select id="salesPerson" required>
+                  <option value="">Select a representative</option>
+                  <option value="1">Namusisi Catherine</option>
+                  <option value="2">Nassozzi Rebecca</option>
+                </select>
+              </div>
             </div>
-            <div>
-                <a href="sales registration form.html">Sales Managent</a>
+          </section>
+
+          <!-- SECTION 2 -->
+          <section>
+            <h2>Customer Details</h2>
+
+            <div class="input-container">
+              <div class="input-section">
+                <label for="name">Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  placeholder="Enter full name"
+                  required
+                />
+              </div>
+
+              <div class="input-section">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="number"
+                  id="phone"
+                  placeholder="Enter phone number"
+                  required
+                />
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 3 -->
+          <section>
+            <div class="input-container">
+              <div class="input-section">
+                <label for="email">Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  placeholder="Enter email"
+                  required
+                />
+              </div>
+
+              <div class="input-section">
+                <label for="customer">Customer Type</label>
+                <select id="customer" required>
+                  <option value="" disabled selected>
+                    Select customer type
+                  </option>
+                  <option value="1">Cash Customer</option>
+                  <option value="2">Credit Customer</option>
+                  <option value="3">Deposit Customer</option>
+                  <option value="4">Registered Customer</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION 4 -->
+          <section>
+            <h2>Items</h2>
+
+            <!-- Item Row 1 -->
+            <div class="input-container">
+              <div class="input-section">
+                <label for="pdt1">Pdt Id</label>
+                <input type="text" id="pdt1" />
+              </div>
+
+              <div class="input-section">
+                <label for="qty1">Quantity</label>
+                <input type="number" id="qty1" />
+              </div>
+
+              <div class="input-section">
+                <label for="price1">Unit Price</label>
+                <input type="number" id="price1" />
+              </div>
             </div>
 
-        </div>
-        <div class="content">
-            <form action="">
-                <!--Section 1 -->
+            <!-- Item Row 2 -->
+            <div class="input-container">
+              <div class="input-section">
+                <input type="text" />
+              </div>
 
-                <section>
-                    <h1>Sales Registration</h1>
-                    <div class="input container">
+              <div class="input-section">
+                <input type="number" />
+              </div>
 
-                        <div class="input-section">
-                            <label for="salesDate">Sale Date</label>
-                            <input type="date">
-                        </div>
+              <div class="input-section">
+                <input type="number" />
+              </div>
+            </div>
+          </section>
 
-                        <div class="input-section">
-
-                            <label for="salesperson">Sales Person</lable>
-                                <select name="" id="">
-                                    <option value="">Select Sales Representative</option>
-                                    <option value="1">Namusisi Catherine</option>
-                                    <option value="2">Nassozi Rebecca</option>
-                                </select>
-                        </div>
-                        <!--Section 2 -->
-                        <div class="input-container">
-                            <div class="input-section">
-                                <label>Customer Name</label>
-                                <input type="text" placeholder="Enter full name">
-                            </div>
-                            <!-- Section 3-->
-                            <div class="input section">
-                                <label for="email">Email </label>
-                                <input type="email" id="email" placeholder="Enter email">
-                            </div>
-                            <!--Section 4-->
-
-                            <div class="input-section">
-                                <label> Phone Number</label>
-                                <input type="text" placeholder="Enter Phone number">
-
-                            </div>
-
-                        </div>
-                        <!--Section 4-->
-                        <h3 style="margin-top: 20px;">Items</h3>
-                        <div class="item-grid" style="display: flex; gap: 10px;">
-                            <input type="text" placeholder="Pdt ID" style="flex: 2;">
-                            <input type="number" placeholder="Quanty" style="flex: 1;">
-                            <input type="text" placeholder="Unit Price" style="flex: 1">
-
-                        </div>
-                        <!--Section5-->
-                        <div class="button-row" style="margin-top:30px; display: flex; justify-content: flex-end; gap:10px;">
-                            <button type="button" style="background-color: border; none; padding: 10px 20px;">Cancel</button>
-                            <button type="submit" style="background-color: white; border: none; padding:20px;">Submit</button>
-                        </div>
-
-                </section>
-
-            </form>
-        </div>
+          <!-- Buttons -->
+          <div class="buttons">
+            <button type="reset" class="cancel">Cancel</button>
+            <button type="submit" class="submit">Submit</button>
+          </div>
+        </form>
+      </div>
     </div>
-</body>
-
+  </body>
 </html>
